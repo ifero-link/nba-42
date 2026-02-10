@@ -1,0 +1,88 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "name": "Chicago Bulls",
+      "year": "1995-96",
+      "starters": [
+        { "id": 1, "name": "Michael Jordan" },
+        { "id": 2, "name": "Scottie Pippen" },
+        { "id": 3, "name": "Dennis Rodman" },
+        { "id": 4, "name": "Ron Harper" },
+        { "id": 5, "name": "Luc Longley" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Los Angeles Lakers",
+      "year": "1986-87",
+      "starters": [
+        { "id": 1, "name": "Magic Johnson" },
+        { "id": 2, "name": "James Worthy" },
+        { "id": 3, "name": "Kareem Abdul-Jabbar" },
+        { "id": 4, "name": "Byron Scott" },
+        { "id": 5, "name": "A.C. Green" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Boston Celtics",
+      "year": "1985-86",
+      "starters": [
+        { "id": 1, "name": "Larry Bird" },
+        { "id": 2, "name": "Kevin McHale" },
+        { "id": 3, "name": "Robert Parish" },
+        { "id": 4, "name": "Dennis Johnson" },
+        { "id": 5, "name": "Danny Ainge" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "San Antonio Spurs",
+      "year": "2013-14",
+      "starters": [
+        { "id": 1, "name": "Tim Duncan" },
+        { "id": 2, "name": "Tony Parker" },
+        { "id": 3, "name": "Kawhi Leonard" },
+        { "id": 4, "name": "Danny Green" },
+        { "id": 5, "name": "Tiago Splitter" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Golden State Warriors",
+      "year": "2016-17",
+      "starters": [
+        { "id": 1, "name": "Stephen Curry" },
+        { "id": 2, "name": "Klay Thompson" },
+        { "id": 3, "name": "Kevin Durant" },
+        { "id": 4, "name": "Draymond Green" },
+        { "id": 5, "name": "Zaza Pachulia" }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Detroit Pistons",
+      "year": "1988-89",
+      "starters": [
+        { "id": 1, "name": "Isiah Thomas" },
+        { "id": 2, "name": "Joe Dumars" },
+        { "id": 3, "name": "Bill Laimbeer" },
+        { "id": 4, "name": "Dennis Rodman" },
+        { "id": 5, "name": "Mark Aguirre" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "New York Knicks",
+      "year": "1969-70",
+      "starters": [
+        { "id": 1, "name": "Walt Frazier" },
+        { "id": 2, "name": "Willis Reed" },
+        { "id": 3, "name": "Bill Bradley" },
+        { "id": 4, "name": "Dave DeBusschere" },
+        { "id": 5, "name": "Dick Barnett" }
+      ]
+    }
+  ]
+}
