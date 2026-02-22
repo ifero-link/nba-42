@@ -337,4 +337,48 @@ export const retroStyles = StyleSheet.create({
         textShadowColor: '#000',
         textShadowOffset: { width: 2, height: 2 },
     },
+    /* -------- TOP 5 -------- */
+
+    topContainer: {
+        marginTop: 35,
+        backgroundColor: '#0B5E7A',
+        borderRightWidth: 5,
+        borderBottomWidth: 5,
+        borderColor: '#003447',
+        padding: 14,
+        width: '95%',
+        alignSelf: 'center',
+    },
+
+    topRow: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        marginVertical: 6,
+        borderBottomWidth: 1,
+        borderBottomColor: '#004058',
+        paddingBottom: 4,
+    },
+
+    topPosition: {
+        fontSize: 10,
+        color: '#FFD700',
+        fontFamily: FONT_PIXEL,
+        width: 30,
+    },
+
+    topName: {
+        flex: 1,
+        fontSize: 9,
+        color: '#FFFFFF',
+        fontFamily: FONT_PIXEL,
+    },
+
+    topPoints: {
+        fontSize: 9,
+        color: '#00FF41',
+        fontFamily: FONT_PIXEL,
+    },
+   
+
 });
